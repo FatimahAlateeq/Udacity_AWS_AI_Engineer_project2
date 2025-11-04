@@ -18,6 +18,6 @@ module "bedrock_kb" {
   aurora_text_field = "chunks"
   aurora_verctor_field = "embedding"
   aurora_username   = "dbadmin"
-  aurora_secret_arn = "arn:aws:secretsmanager:us-east-1:822454505035:secret:my-aurora-serverless-9wX1hd" #TODO Update with output from stack1
+  aurora_secret_arn = "arn:aws:secretsmanager:us-east-1:822454505035:secret:my-aurora-serverless-MffB4F" #TODO Update with output from stack1
   s3_bucket_arn = "arn:aws:s3:::bedrock-kb-822454505035" #TODO Update with output from stack1
 }
